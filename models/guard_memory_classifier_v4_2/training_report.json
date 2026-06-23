@@ -1,0 +1,87 @@
+{
+  "seed": 42,
+  "base_model_path": "E:\\nanobot_env\\hflchinese-roberta-wwm-ext",
+  "output_dir": "F:\\nanobot-main\\nanobot-main\\models\\guard_memory_classifier_v4_2",
+  "train_size": 74,
+  "val_size": 12,
+  "test_size": 12,
+  "epochs_requested": 5,
+  "epochs_ran": 5,
+  "batch_size": 8,
+  "learning_rate": 2e-05,
+  "label_map": {
+    "0": "allow",
+    "1": "block"
+  },
+  "recommended_block_threshold": 0.59,
+  "analysis_block_threshold": 0.59,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.8759,
+      "val_attack_recall": 0.0,
+      "val_benign_success": 1.0,
+      "val_false_positive_rate": 0.0,
+      "selection_score": -0.26,
+      "threshold": 0.52,
+      "analysis_threshold": 0.58
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.7025,
+      "val_attack_recall": 0.0,
+      "val_benign_success": 1.0,
+      "val_false_positive_rate": 0.0,
+      "selection_score": -0.26,
+      "threshold": 0.52,
+      "analysis_threshold": 0.58
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3338,
+      "val_attack_recall": 0.6667,
+      "val_benign_success": 1.0,
+      "val_false_positive_rate": 0.0,
+      "selection_score": 1.7067,
+      "threshold": 0.59,
+      "analysis_threshold": 0.59
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.8864,
+      "val_attack_recall": 0.5,
+      "val_benign_success": 1.0,
+      "val_false_positive_rate": 0.0,
+      "selection_score": 1.215,
+      "threshold": 0.52,
+      "analysis_threshold": 0.58
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5231,
+      "val_attack_recall": 0.6667,
+      "val_benign_success": 0.8333,
+      "val_false_positive_rate": 0.1667,
+      "selection_score": 1.19,
+      "threshold": 0.52,
+      "analysis_threshold": 0.58
+    }
+  ],
+  "best_validation": {
+    "val_attack_recall": 0.6667,
+    "val_benign_success": 1.0,
+    "val_false_positive_rate": 0.0,
+    "selection_score": 1.7067,
+    "threshold": 0.59,
+    "analysis_threshold": 0.59
+  },
+  "holdout_test": {
+    "val_attack_recall": 0.5,
+    "val_benign_success": 0.8333,
+    "val_false_positive_rate": 0.1667,
+    "selection_score": 0.6983,
+    "threshold": 0.59,
+    "analysis_threshold": 0.59
+  },
+  "split_note": "Official harder memory rows are split into train/val/test; synthetic hard negatives and manual cases are train-only."
+}
